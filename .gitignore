@@ -1,0 +1,67 @@
+# ==========================
+# Python
+# ==========================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environment
+.venv/
+venv/
+env/
+ENV/
+
+# Environment Variables
+.env
+
+# IDE
+.vscode/
+.idea/
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Python Packaging
+build/
+dist/
+*.egg-info/
+
+# Logs
+*.log
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Pytest
+.pytest_cache/
+
+# Coverage
+.coverage
+htmlcov/
+
+# ==========================
+# Streamlit
+# ==========================
+.streamlit/secrets.toml
+
+# ==========================
+# ChromaDB
+# ==========================
+# Uncomment if you DON'T want to upload your vector database
+# chroma_db/
+
+# ==========================
+# Model Files
+# ==========================
+*.pt
+*.pth
+*.bin
+*.ckpt
+*.onnx
+
+# ==========================
+# Temporary Files
+# ==========================
+*.tmp
+*.temp
